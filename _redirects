@@ -1,0 +1,12 @@
+# Alte Wix-Adressen dauerhaft umleiten
+/über-homestaging            /home-staging/           301
+/%C3%BCber-homestaging       /home-staging/           301
+/homestaging                 /home-staging/           301
+/services-1                  /einrichtungsberatung/   301
+/beispiele                   /referenzen/             301
+/über-mich                   /ueber-mich/             301
+/%C3%BCber-mich              /ueber-mich/             301
+/contact-7                   /kontakt/                301
+/agbs                        /agb/                    301
+/datenschutzerklärung        /datenschutz/            301
+/datenschutzerkl%C3%A4rung   /datenschutz/            301
